@@ -1,0 +1,12 @@
+[project]
+name = "inferencegrid"
+version = "0.1.0"
+description = "LLM serving gateway: batching scheduler, GPU-aware routing, model registry, OpenAI-compatible API"
+requires-python = ">=3.10"
+dependencies = ["fastapi>=0.100", "pydantic>=2", "httpx", "uvicorn"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["inferencegrid"]
